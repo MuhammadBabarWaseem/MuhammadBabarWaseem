@@ -110,7 +110,7 @@ for i, (text, hot) in enumerate(chips):
 HI_X = 206
 name_x, name_text_x = 410, 422
 NAME = "Babar"
-name_w = int(sg_text_width(NAME) + 28)  # pill padding + subset embed slack
+name_w = int(sg_text_width(NAME) + 52)  # iberezh-style side padding + embedded font slack
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
