@@ -42,10 +42,15 @@ def esc(s):
     )
 
 
-def sg_text_width(text, size=68, letter_spacing=-2.4):
+def sg_text_width(text, size=68, letter_spacing=-2.4, weight=800):
     from fontTools.ttLib import TTFont
+    from fontTools.varLib.instancer import instantiateVariableFont
 
     f = TTFont(os.path.join("fonts", "SchibstedGrotesk.woff2"))
+    try:
+        f = instantiateVariableFont(f, {"wght": weight})
+    except Exception:
+        pass
     upem = f["head"].unitsPerEm
     gs = f.getGlyphSet()
     adv = 0.0
@@ -110,7 +115,8 @@ for i, (text, hot) in enumerate(chips):
 HI_X = 206
 name_x, name_text_x = 410, 422
 NAME = "Babar"
-name_w = int(sg_text_width(NAME) + 52)  # iberezh-style side padding + embedded font slack
+_name_pad = name_text_x - name_x  # 12px, same inset as iberezh "Ilya"
+name_w = int(_name_pad + sg_text_width(NAME, weight=800) + 36)
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
