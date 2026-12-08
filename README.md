@@ -1,7 +1,7 @@
 <a href="https://mbabarwaseem.vercel.app"><img src="img/hero.svg" width="100%" alt="Hi, I'm Babar. Full stack engineer from Pakistan."></a>
 
 <p align="center">
-  <a href="https://mbabarwaseem.vercel.app"><img src="img/btn-site.svg" height="40" alt="Portfolio"></a>
+  <a href="https://mbabarwaseem.vercel.app"><img src="img/btn-site.svg" height="40" alt="mbabarwaseem.vercel.app"></a>
   <a href="https://www.linkedin.com/in/muhammadbabarwaseem/"><img src="img/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="mailto:mbabarwaseem@gmail.com"><img src="img/btn-gmail.svg" height="40" alt="Email"></a>
   <a href="https://www.hackerrank.com/profile/mbabarwaseem"><img src="img/btn-hackerrank.svg" height="40" alt="HackerRank"></a>

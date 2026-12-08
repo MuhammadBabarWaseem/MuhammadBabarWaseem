@@ -92,8 +92,7 @@ for i, (text, hot) in enumerate(chips):
     )
     x += cw + 12
 
-name_x, name_w = 410, 196
-site_w, site_x = 248, 918
+name_x, name_w = 392, 268
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
@@ -104,8 +103,8 @@ w(
     HEAD.format(
         w=1200,
         h=300,
-        a=hero_alt,
-        css='.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}',
+        a=esc(hero_alt),
+        css="",
     )
     + DOTS
     + card(1200, 300)
@@ -113,16 +112,15 @@ w(
 <g class="up" transform="translate(40,52) scale(.72)">{MONOGRAM}</g>
 <text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.1s">Hi, I'm</text>
 <rect x="{name_x}" y="60" width="{name_w}" height="76" rx="12" fill="{T["accent"]}" class="up" style="animation-delay:.2s"/>
-<text x="{name_x + 12}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}" style="animation-delay:.2s">Babar</text>
+<text x="{name_x + name_w / 2}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}" text-anchor="middle" style="animation-delay:.2s">Babar</text>
 <text x="208" y="176" class="s up" font-size="23" fill="{T["text_muted"]}" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
 {''.join(cs)}
-<g class="st"><g transform="rotate(-4 1082 70)"><rect x="{site_x}" y="44" width="{site_w}" height="50" rx="10" fill="{T["accent"]}"/><text x="{site_x + site_w / 2}" y="76" class="m" font-size="17" font-weight="700" fill="{T["accent_fg"]}" text-anchor="middle">mbabarwaseem.vercel.app</text></g></g>
 </svg>""",
 )
 
 # --- Link buttons ---
 for name, label, sub, hot in [
-    ("btn-site", "Portfolio", "mbabarwaseem.vercel.app", 1),
+    ("btn-site", "mbabarwaseem.vercel.app", "", 1),
     ("btn-linkedin", "LinkedIn", "", 0),
     ("btn-gmail", "Email", "mbabarwaseem@gmail.com", 0),
     ("btn-hackerrank", "HackerRank", "mbabarwaseem", 0),
@@ -132,14 +130,15 @@ for name, label, sub, hot in [
         fg, bg, bd = T["accent_fg"], T["accent"], T["accent"]
     else:
         fg, bg, bd = T["text"], T["panel"], T["stroke_chip"]
+    sub_color = T["accent_sub"] if hot else T["text_dim"]
     sub_tspan = (
-        f'<tspan font-weight="400" fill="{T["text_dim"]}" font-size="14" dx="14">{esc(sub)}</tspan>'
+        f'<tspan font-weight="400" fill="{sub_color}" font-size="14" dx="14">{esc(sub)}</tspan>'
         if sub
         else ""
     )
     w(
         name,
-        HEAD.format(w=bw, h=46, a=label, css="")
+        HEAD.format(w=bw, h=46, a=esc(label), css="")
         + f'<rect x="1" y="1" width="{bw-2}" height="44" rx="12" fill="{bg}" stroke="{bd}"/>'
         f'<text x="22" y="29" class="m" font-size="17" font-weight="700" fill="{fg}">{esc(label)}{sub_tspan}</text>'
         "</svg>",
@@ -195,7 +194,7 @@ w(
     HEAD.format(
         w=1200,
         h=H + 20,
-        a=term_alt,
+        a=esc(term_alt),
         css='.ty{animation:ty .5s steps(18) both}@keyframes ty{from{clip-path:inset(0 100% 0 0)}}.bl{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}',
     )
     + DOTS
@@ -232,7 +231,7 @@ for key, eyebrow, title, body, pct in [
         HEAD.format(
             w=580,
             h=230,
-            a=f"{title}: {body}",
+            a=esc(f"{title}: {body}"),
             css='.bar{transform-box:fill-box;transform-origin:left;animation:gr 1.2s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes gr{from{transform:scaleX(0)}}',
         )
         + DOTS
@@ -262,8 +261,8 @@ for i, (num, title, sub) in enumerate(steps):
         f'<rect x="{sx}" y="292" width="196" height="78" rx="12" fill="{T["panel"]}" stroke="{T["stroke"]}"/>'
         f'<rect x="{sx}" y="292" width="196" height="78" rx="12" fill="none" stroke="{T["accent"]}" stroke-width="2" class="hl" style="animation-delay:{1.2 + i * 1:.1f}s"/>'
         f'<text x="{sx + 16}" y="323" class="m" font-size="12" fill="{T["text_dim"]}">{num}</text>'
-        f'<text x="{sx + 44}" y="323" class="m" font-size="16" font-weight="700" fill="{T["text"]}">{title}</text>'
-        f'<text x="{sx + 16}" y="352" class="m" font-size="12" fill="{T["text_muted"]}">{sub}</text></g>'
+        f'<text x="{sx + 44}" y="323" class="m" font-size="16" font-weight="700" fill="{T["text"]}">{esc(title)}</text>'
+        f'<text x="{sx + 16}" y="352" class="m" font-size="12" fill="{T["text_muted"]}">{esc(sub)}</text></g>'
     )
 
 w(
@@ -271,7 +270,7 @@ w(
     HEAD.format(
         w=1200,
         h=400,
-        a="How I build: discover, design, build, ship, and scale full stack products.",
+        a=esc("How I build: discover, design, build, ship, and scale full stack products."),
         css='.hl{opacity:0;animation:hl 6s linear infinite both}@keyframes hl{0%{opacity:0}3%,15%{opacity:1}19%,100%{opacity:0}}',
     )
     + f'<rect width="1200" height="400" rx="22" fill="{T["bg"]}"/>'
@@ -387,7 +386,7 @@ w(
     HEAD.format(
         w=1200,
         h=316,
-        a=f"On GitHub: {tiles[0][0]} contributions in the last year.",
+        a=esc(f"On GitHub: {tiles[0][0]} contributions in the last year."),
         css="",
     )
     + DOTS
@@ -449,7 +448,7 @@ w(
     HEAD.format(
         w=1200,
         h=490,
-        a=f"{fmt(six)} contributions in the last 6 months, shown per day.",
+        a=esc(f"{fmt(six)} contributions in the last 6 months, shown per day."),
         css='.pop{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.34,1.56,.64,1) both}@keyframes pop{from{opacity:0;transform:scale(.4)}}',
     )
     + DOTS
@@ -491,7 +490,7 @@ w(
     HEAD.format(
         w=1200,
         h=370,
-        a="Contributions per month over the last 12 months.",
+        a=esc("Contributions per month over the last 12 months."),
         css='.bar{transform-box:fill-box;transform-origin:bottom;animation:gr .9s cubic-bezier(.2,.8,.2,1) both}@keyframes gr{from{transform:scaleY(0)}}',
     )
     + DOTS
