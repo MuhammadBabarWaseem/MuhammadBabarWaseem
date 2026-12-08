@@ -1,28 +1,27 @@
-<!-- Profile images use raw.githubusercontent.com so GitHub serves SVGs reliably on the profile tab -->
-<!-- Bump ?v= when you need to bust browser/CDN cache after visual fixes (now v=7) -->
+<!-- Relative img/ paths (same as iberezh/iberezh) — GitHub serves SVGs from the repo; raw.githubusercontent.com/main can stay stale after updates -->
 
-<a href="https://mbabarwaseem.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/hero.svg?v=7" width="100%" alt="Hi, I'm Babar. Full stack engineer from Pakistan."></a>
+<a href="https://mbabarwaseem.vercel.app"><img src="img/hero.svg" width="100%" alt="Hi, I'm Babar. Full stack engineer from Pakistan."></a>
 
 <p align="center">
-  <a href="https://mbabarwaseem.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/btn-site.svg?v=7" height="40" alt="mbabarwaseem.vercel.app"></a>
-  <a href="https://www.linkedin.com/in/muhammadbabarwaseem/"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/btn-linkedin.svg?v=7" height="40" alt="LinkedIn"></a>
-  <a href="mailto:mbabarwaseem@gmail.com"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/btn-gmail.svg?v=7" height="40" alt="Email"></a>
-  <a href="https://www.hackerrank.com/profile/mbabarwaseem"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/btn-hackerrank.svg?v=7" height="40" alt="HackerRank"></a>
+  <a href="https://mbabarwaseem.vercel.app"><img src="img/btn-site.svg" height="40" alt="mbabarwaseem.vercel.app"></a>
+  <a href="https://www.linkedin.com/in/muhammadbabarwaseem/"><img src="img/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="mailto:mbabarwaseem@gmail.com"><img src="img/btn-gmail.svg" height="40" alt="Email"></a>
+  <a href="https://www.hackerrank.com/profile/mbabarwaseem"><img src="img/btn-hackerrank.svg" height="40" alt="HackerRank"></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/stats.svg?v=7" width="100%" alt="My GitHub numbers">
+<img src="img/stats.svg" width="100%" alt="My GitHub numbers">
 
 <p>
-  <a href="https://mbabarwaseem.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/focus-stack.svg?v=7" width="49%" alt="Mobile and web stack focus"></a>
-  <a href="https://www.linkedin.com/in/muhammadbabarwaseem/"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/focus-ai.svg?v=7" width="49%" alt="AI and platform focus"></a>
+  <a href="https://mbabarwaseem.vercel.app"><img src="img/focus-stack.svg" width="49%" alt="Mobile and web stack focus"></a>
+  <a href="https://www.linkedin.com/in/muhammadbabarwaseem/"><img src="img/focus-ai.svg" width="49%" alt="AI and platform focus"></a>
 </p>
 
 <p align="center"><a href="https://buymeacoffee.com/mbabarwasem"><b>Buy me a coffee →</b></a></p>
 
-<img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/heatmap.svg?v=7" width="100%" alt="Contributions per day, last 6 months">
-<img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/months.svg?v=7" width="100%" alt="Contributions per month, last 12 months">
-<img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/terminal.svg?v=7" width="100%" alt="whoami and what I'm doing now">
+<img src="img/heatmap.svg" width="100%" alt="Contributions per day, last 6 months">
+<img src="img/months.svg" width="100%" alt="Contributions per month, last 12 months">
+<img src="img/terminal.svg" width="100%" alt="whoami and what I'm doing now">
 
-<a href="https://mbabarwaseem.vercel.app"><img src="https://raw.githubusercontent.com/MuhammadBabarWaseem/MuhammadBabarWaseem/main/img/spotlight.svg?v=7" width="100%" alt="How I build full stack products"></a>
+<a href="https://mbabarwaseem.vercel.app"><img src="img/spotlight.svg" width="100%" alt="How I build full stack products"></a>
 
 <p align="center"><sub>Custom violet profile cards · numbers redrawn every night by a GitHub Action · <a href="https://mbabarwaseem.vercel.app">mbabarwaseem.vercel.app</a></sub></p>

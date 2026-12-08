@@ -94,7 +94,8 @@ for i, (text, hot) in enumerate(chips):
 
 # Same headline layout as iberezh/iberezh (410/152 for "Ilya"); slightly wider for "Babar"
 HI_X = 206
-name_x, name_w, name_text_x = 410, 186, 422
+# iberezh: 410 / 152 / 422 for "Ilya"; +34px width for the extra glyph in "Babar"
+name_x, name_w, name_text_x = 410, 170, 422
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
