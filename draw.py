@@ -80,14 +80,21 @@ def card(w, h):
     return f'<rect width="{w}" height="{h}" rx="22" fill="{T["bg"]}"/><rect width="{w}" height="{h}" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="21.5" fill="none" stroke="{T["stroke"]}"/>'
 
 
+# </> as paths (not clipped text) — JetBrains subset + clipPath was cutting the closing >
+CODE_GLYPH = f'''<g fill="none" stroke="{T["text"]}" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="80,91 72,108 80,125"/>
+<line x1="96" y1="89" x2="104" y2="127"/>
+<polyline points="120,91 128,108 120,125"/>
+</g>'''
+
 MONOGRAM = f'''<path d="M46 18 H154 V122 C154 152 130 170 100 182 C70 170 46 152 46 122 Z" fill="none" stroke="{T["text"]}" stroke-width="9"/>
 <clipPath id="crin"><path d="M56 34 H144 V120 C144 142 123 156 100 165 C77 156 56 142 56 120 Z"/></clipPath>
 <g clip-path="url(#crin)">
 <rect x="56" y="34" width="88" height="8" fill="{T["accent"]}"/>
-<text x="100" y="118" class="m" font-size="40" font-weight="700" fill="{T["text"]}" text-anchor="middle">&lt;/&gt;</text>
 <rect x="56" y="128" width="88" height="36" rx="6" fill="{T["panel"]}" stroke="{T["stroke"]}"/>
 <text x="100" y="152" class="m" font-size="16" font-weight="700" fill="{T["accent"]}" text-anchor="middle">MBW</text>
-</g>'''
+</g>
+{CODE_GLYPH}'''
 
 
 def w(name, s):
