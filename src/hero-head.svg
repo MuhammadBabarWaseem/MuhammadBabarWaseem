@@ -18,8 +18,8 @@
 <text x="100" y="152" class="m" font-size="16" font-weight="700" fill="#7C3AED" text-anchor="middle">MBW</text>
 </g></g>
 <text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#F4F2FF" style="animation-delay:.1s">Hi, I'm</text>
-<defs><clipPath id="namePill"><rect x="410" y="60" width="239" height="76" rx="12"/></clipPath></defs>
-<rect x="410" y="60" width="239" height="76" rx="12" fill="#7C3AED" class="up" style="animation-delay:.2s"/>
+<defs><clipPath id="namePill"><rect x="410" y="60" width="245" height="76" rx="12"/></clipPath></defs>
+<rect x="410" y="60" width="245" height="76" rx="12" fill="#7C3AED" class="up" style="animation-delay:.2s"/>
 <text x="422" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#F4F2FF" style="animation-delay:.2s">Babar</text>
 <g clip-path="url(#namePill)" class="up" style="animation-delay:.2s"><text x="422" y="118" class="s" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#0B0A12">Babar</text></g>
 <text x="208" y="176" class="s up" font-size="23" fill="#B8B4CC" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
