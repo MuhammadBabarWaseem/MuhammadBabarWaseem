@@ -122,11 +122,13 @@ for i, (text, hot) in enumerate(chips):
     x += cw + 12
 
 HI_X = 206
-HI_GAP = 52  # clear space after the "m" before the purple badge
+HI_GAP = 28  # ~iberezh spacing; +8px fudge for embedded font vs full metrics
 hi_w = sg_advance("Hi, I'm")
 babar_w = sg_advance("Babar")
-name_x = int(max(HI_X + hi_w + HI_GAP, 502))
-name_w = int(babar_w + 60)
+name_x = int(HI_X + hi_w + HI_GAP + 8)
+name_pad = 28
+name_w = int(babar_w + name_pad * 2)
+name_text_x = name_x + name_pad
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
@@ -146,7 +148,7 @@ w(
 <g class="up" transform="translate(40,52) scale(.72)">{MONOGRAM}</g>
 <text x="{HI_X}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.1s">Hi, I'm</text>
 <rect x="{name_x}" y="60" width="{name_w}" height="76" rx="12" fill="{T["accent"]}" class="up" style="animation-delay:.2s"/>
-<text x="{name_x + name_w / 2}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}" text-anchor="middle" style="animation-delay:.2s">Babar</text>
+<text x="{name_text_x}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}" style="animation-delay:.2s">Babar</text>
 <text x="208" y="176" class="s up" font-size="23" fill="{T["text_muted"]}" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
 {''.join(cs)}
 </svg>""",
