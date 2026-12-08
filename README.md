@@ -1,6 +1,6 @@
-<!-- Relative img/ paths (same as iberezh/iberezh) — GitHub serves SVGs from the repo; raw.githubusercontent.com/main can stay stale after updates -->
+<!-- Hero uses blob?raw=true — github.com/.../raw/main/img/*.svg CDN can stay stale after updates -->
 
-<a href="https://mbabarwaseem.vercel.app"><img src="img/profile-hero.svg" width="100%" alt="Hi, I'm Babar. Full stack engineer from Pakistan."></a>
+<a href="https://mbabarwaseem.vercel.app"><img src="https://github.com/MuhammadBabarWaseem/MuhammadBabarWaseem/blob/main/img/profile-hero.svg?raw=true" width="100%" alt="Hi, I'm Babar. Full stack engineer from Pakistan."></a>
 
 <p align="center">
   <a href="https://mbabarwaseem.vercel.app"><img src="img/btn-site.svg" height="40" alt="mbabarwaseem.vercel.app"></a>

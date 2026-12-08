@@ -42,6 +42,20 @@ def esc(s):
     )
 
 
+def sg_text_width(text, size=68, letter_spacing=-2.4):
+    from fontTools.ttLib import TTFont
+
+    f = TTFont(os.path.join("fonts", "SchibstedGrotesk.woff2"))
+    upem = f["head"].unitsPerEm
+    gs = f.getGlyphSet()
+    adv = 0.0
+    for i, ch in enumerate(text):
+        adv += gs[ch].width * size / upem
+        if i < len(text) - 1:
+            adv += letter_spacing
+    return adv
+
+
 HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{a}">
 <style>
 /*FONTS*/
@@ -92,10 +106,11 @@ for i, (text, hot) in enumerate(chips):
     )
     x += cw + 12
 
-# Same headline layout as iberezh/iberezh (410/152 for "Ilya"); slightly wider for "Babar"
+# Same headline layout as iberezh/iberezh (410/152/422 for "Ilya")
 HI_X = 206
-# iberezh: 410 / 152 / 422 for "Ilya"; wider pill so full "Babar" stays on accent fill
-name_x, name_w, name_text_x = 410, 188, 422
+name_x, name_text_x = 410, 422
+NAME = "Babar"
+name_w = int(sg_text_width(NAME) + 28)  # pill padding + subset embed slack
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
@@ -114,8 +129,10 @@ w(
     + f"""
 <g class="up" transform="translate(40,52) scale(.72)">{MONOGRAM}</g>
 <text x="{HI_X}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.1s">Hi, I'm</text>
+<defs><clipPath id="namePill"><rect x="{name_x}" y="60" width="{name_w}" height="76" rx="12"/></clipPath></defs>
 <rect x="{name_x}" y="60" width="{name_w}" height="76" rx="12" fill="{T["accent"]}" class="up" style="animation-delay:.2s"/>
-<text x="{name_text_x}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}" style="animation-delay:.2s">Babar</text>
+<text x="{name_text_x}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.2s">{NAME}</text>
+<g clip-path="url(#namePill)" class="up" style="animation-delay:.2s"><text x="{name_text_x}" y="118" class="s" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}">{NAME}</text></g>
 <text x="208" y="176" class="s up" font-size="23" fill="{T["text_muted"]}" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
 {''.join(cs)}
 </svg>""",
