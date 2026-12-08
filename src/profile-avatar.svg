@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Muhammad Babar Waseem. MBW monogram on violet profile theme.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1C1A28"/></pattern></defs><rect width="512" height="512" fill="#0B0A12"/><rect width="512" height="512" fill="url(#g)"/><circle cx="256" cy="264" r="158" fill="#2E1065" opacity=".45"/><g transform="translate(256,266) scale(2.75) translate(-100,-100)"><path d="M46 18 H154 V122 C154 152 130 170 100 182 C70 170 46 152 46 122 Z" fill="none" stroke="#F4F2FF" stroke-width="9"/>
+<clipPath id="crin"><path d="M62 34 H138 V120 C138 142 121 156 100 165 C79 156 62 142 62 120 Z"/></clipPath>
+<g clip-path="url(#crin)">
+<rect x="62" y="34" width="76" height="8" fill="#7C3AED"/>
+<text x="72" y="118" class="m" font-size="42" font-weight="700" fill="#F4F2FF">&lt;/&gt;</text>
+<rect x="62" y="128" width="76" height="36" rx="6" fill="#12111A" stroke="#2A2838"/>
+<text x="100" y="152" class="m" font-size="16" font-weight="700" fill="#7C3AED" text-anchor="middle">MBW</text>
+</g></g><rect x="0" y="506" width="512" height="6" fill="#7C3AED"/></svg>

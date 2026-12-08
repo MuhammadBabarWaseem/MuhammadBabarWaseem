@@ -22,3 +22,14 @@ for src in sorted(glob.glob('src/*.svg')):
     out = 'img/' + os.path.basename(src)
     open(out, 'w').write(svg)
     print(out, round(len(svg) / 1024), 'KB')
+
+avatar = "img/profile-avatar.svg"
+png = "img/profile-avatar.png"
+if os.path.isfile(avatar):
+    try:
+        import cairosvg
+
+        cairosvg.svg2png(url=avatar, write_to=png, output_width=512, output_height=512)
+        print(png, round(os.path.getsize(png) / 1024), "KB")
+    except ImportError:
+        print("skip PNG avatar (pip install cairosvg)", file=sys.stderr)

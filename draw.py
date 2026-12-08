@@ -144,6 +144,25 @@ w(
 </svg>""",
 )
 
+# --- GitHub profile photo (512×512; upload img/profile-avatar.png in Settings → Profile) ---
+AV = 512
+w(
+    "profile-avatar",
+    HEAD.format(
+        w=AV,
+        h=AV,
+        a=esc("Muhammad Babar Waseem. MBW monogram on violet profile theme."),
+        css="",
+    )
+    + DOTS
+    + f'<rect width="{AV}" height="{AV}" fill="{T["bg"]}"/>'
+    + f'<rect width="{AV}" height="{AV}" fill="url(#g)"/>'
+    + f'<circle cx="{AV // 2}" cy="{AV // 2 + 8}" r="158" fill="{T["accent_soft"]}" opacity=".45"/>'
+    + f'<g transform="translate({AV // 2},{AV // 2 + 10}) scale(2.75) translate(-100,-100)">{MONOGRAM}</g>'
+    + f'<rect x="0" y="{AV - 6}" width="{AV}" height="6" fill="{T["accent"]}"/>'
+    + "</svg>",
+)
+
 # --- Link buttons ---
 for name, label, sub, hot in [
     ("btn-site", "mbabarwaseem.vercel.app", "", 1),
