@@ -23,5 +23,3 @@
 <img src="img/terminal.svg" width="100%" alt="whoami and what I'm doing now">
 
 <a href="https://mbabarwaseem.vercel.app"><img src="img/spotlight.svg" width="100%" alt="How I build full stack products"></a>
-
-<p align="center"><sub>Custom violet profile cards · numbers redrawn every night by a GitHub Action · <a href="https://mbabarwaseem.vercel.app">mbabarwaseem.vercel.app</a></sub></p>
