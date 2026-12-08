@@ -92,7 +92,8 @@ for i, (text, hot) in enumerate(chips):
     )
     x += cw + 12
 
-name_x, name_w = 392, 268
+# Leave gap after "Hi, I'm" so the badge does not cover the "m" (iberezh uses x=410 for shorter name)
+name_x, name_w = 468, 204
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
