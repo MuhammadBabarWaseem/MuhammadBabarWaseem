@@ -102,7 +102,7 @@ hero_alt = (
     "I build scalable web and mobile apps and explore AI systems."
 )
 w(
-    "hero",
+    "profile-hero",
     HEAD.format(
         w=1200,
         h=300,

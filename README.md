@@ -1,6 +1,6 @@
 <!-- Relative img/ paths (same as iberezh/iberezh) — GitHub serves SVGs from the repo; raw.githubusercontent.com/main can stay stale after updates -->
 
-<a href="https://mbabarwaseem.vercel.app"><img src="img/hero.svg" width="100%" alt="Hi, I'm Babar. Full stack engineer from Pakistan."></a>
+<a href="https://mbabarwaseem.vercel.app"><img src="img/profile-hero.svg" width="100%" alt="Hi, I'm Babar. Full stack engineer from Pakistan."></a>
 
 <p align="center">
   <a href="https://mbabarwaseem.vercel.app"><img src="img/btn-site.svg" height="40" alt="mbabarwaseem.vercel.app"></a>
