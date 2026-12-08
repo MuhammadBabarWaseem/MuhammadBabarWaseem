@@ -42,35 +42,6 @@ def esc(s):
     )
 
 
-_SG = None
-
-
-def sg_advance(text, size=68, tracking=-2.4):
-    """Pixel width of hero headline text (matches embedded Schibsted Grotesk)."""
-    global _SG
-    import os
-    from fontTools.ttLib import TTFont
-
-    if _SG is None:
-        root = os.path.dirname(os.path.abspath(__file__))
-        _SG = TTFont(os.path.join(root, "fonts", "SchibstedGrotesk.woff2"))
-    font = _SG
-    cmap = font.getBestCmap()
-    hmtx = font["hmtx"]
-    scale = size / font["head"].unitsPerEm
-    total = 0.0
-    for i, ch in enumerate(text):
-        gid = cmap.get(ord(ch))
-        if gid is None:
-            total += 400 * scale
-            continue
-        gname = font.getGlyphName(gid) if isinstance(gid, int) else gid
-        total += hmtx[gname][0] * scale
-        if i:
-            total += tracking
-    return total
-
-
 HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{a}">
 <style>
 /*FONTS*/
@@ -121,14 +92,9 @@ for i, (text, hot) in enumerate(chips):
     )
     x += cw + 12
 
+# Same headline layout as iberezh/iberezh (410/152 for "Ilya"); slightly wider for "Babar"
 HI_X = 206
-HI_GAP = 28  # ~iberezh spacing; +8px fudge for embedded font vs full metrics
-hi_w = sg_advance("Hi, I'm")
-babar_w = sg_advance("Babar")
-name_x = int(HI_X + hi_w + HI_GAP + 8)
-name_pad = 28
-name_w = int(babar_w + name_pad * 2)
-name_text_x = name_x + name_pad
+name_x, name_w, name_text_x = 410, 186, 422
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
