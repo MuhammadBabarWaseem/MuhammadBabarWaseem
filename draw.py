@@ -81,11 +81,11 @@ def card(w, h):
 
 
 MONOGRAM = f'''<path d="M46 18 H154 V122 C154 152 130 170 100 182 C70 170 46 152 46 122 Z" fill="none" stroke="{T["text"]}" stroke-width="9"/>
-<clipPath id="crin"><path d="M62 34 H138 V120 C138 142 121 156 100 165 C79 156 62 142 62 120 Z"/></clipPath>
+<clipPath id="crin"><path d="M56 34 H144 V120 C144 142 123 156 100 165 C77 156 56 142 56 120 Z"/></clipPath>
 <g clip-path="url(#crin)">
-<rect x="62" y="34" width="76" height="8" fill="{T["accent"]}"/>
-<text x="72" y="118" class="m" font-size="42" font-weight="700" fill="{T["text"]}">&lt;/&gt;</text>
-<rect x="62" y="128" width="76" height="36" rx="6" fill="{T["panel"]}" stroke="{T["stroke"]}"/>
+<rect x="56" y="34" width="88" height="8" fill="{T["accent"]}"/>
+<text x="100" y="118" class="m" font-size="40" font-weight="700" fill="{T["text"]}" text-anchor="middle">&lt;/&gt;</text>
+<rect x="56" y="128" width="88" height="36" rx="6" fill="{T["panel"]}" stroke="{T["stroke"]}"/>
 <text x="100" y="152" class="m" font-size="16" font-weight="700" fill="{T["accent"]}" text-anchor="middle">MBW</text>
 </g>'''
 
