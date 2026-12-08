@@ -22,10 +22,8 @@
 <polyline points="120,91 128,108 120,125"/>
 </g></g>
 <text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#F4F2FF" style="animation-delay:.1s">Hi, I'm</text>
-<defs><clipPath id="namePill"><rect x="410" y="60" width="245" height="76" rx="12"/></clipPath></defs>
 <rect x="410" y="60" width="245" height="76" rx="12" fill="#7C3AED" class="up" style="animation-delay:.2s"/>
 <text x="422" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#F4F2FF" style="animation-delay:.2s">Babar</text>
-<g clip-path="url(#namePill)" class="up" style="animation-delay:.2s"><text x="422" y="118" class="s" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#0B0A12">Babar</text></g>
 <text x="208" y="176" class="s up" font-size="23" fill="#B8B4CC" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
 <g class="up" style="animation-delay:0.45s"><rect x="208" y="214" width="190" height="36" rx="18" fill="#12111A" stroke="#7C3AED"/><text x="223" y="237" class="m" font-size="14" fill="#F4F2FF">full stack engineer</text></g><g class="up" style="animation-delay:0.53s"><rect x="409.6" y="214" width="131" height="36" rx="18" fill="#12111A" stroke="#353247"/><text x="424.6" y="237" class="m" font-size="14" fill="#F4F2FF">react native</text></g><g class="up" style="animation-delay:0.61s"><rect x="552.4000000000001" y="214" width="223" height="36" rx="18" fill="#12111A" stroke="#353247"/><text x="567.4000000000001" y="237" class="m" font-size="14" fill="#F4F2FF">LLMs · RAG · AI systems</text></g>
 </svg>

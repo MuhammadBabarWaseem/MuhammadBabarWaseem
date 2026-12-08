@@ -15,7 +15,7 @@ T = {
     "accent": "#7C3AED",
     "accent_dim": "#5B21B6",
     "accent_soft": "#2E1065",
-    "accent_fg": "#0B0A12",
+    "accent_fg": "#F4F2FF",
     "accent_sub": "#DDD6FE",
     "bg": "#0B0A12",
     "panel": "#12111A",
@@ -142,10 +142,8 @@ w(
     + f"""
 <g class="up" transform="translate(40,52) scale(.72)">{MONOGRAM}</g>
 <text x="{HI_X}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.1s">Hi, I'm</text>
-<defs><clipPath id="namePill"><rect x="{name_x}" y="60" width="{name_w}" height="76" rx="12"/></clipPath></defs>
 <rect x="{name_x}" y="60" width="{name_w}" height="76" rx="12" fill="{T["accent"]}" class="up" style="animation-delay:.2s"/>
-<text x="{name_text_x}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.2s">{NAME}</text>
-<g clip-path="url(#namePill)" class="up" style="animation-delay:.2s"><text x="{name_text_x}" y="118" class="s" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}">{NAME}</text></g>
+<text x="{name_text_x}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}" style="animation-delay:.2s">{NAME}</text>
 <text x="208" y="176" class="s up" font-size="23" fill="{T["text_muted"]}" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
 {''.join(cs)}
 </svg>""",
