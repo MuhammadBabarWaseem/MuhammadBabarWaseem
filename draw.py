@@ -378,8 +378,6 @@ for d, n in days:
     months[(d.year, d.month)] += n
 full = {k: v for k, v in months.items() if k != (today.year, today.month)}
 bk = max(full, key=full.get) if full else (today.year, today.month)
-stamp = f"redrawn every night · {today.day} {today.strftime('%b %Y')}"
-
 yr = [(d, n) for d, n in days if d > today - dt.timedelta(days=365)]
 bd_day, bd_n = max(yr, key=lambda x: x[1]) if yr else (today, 0)
 
@@ -419,7 +417,6 @@ w(
     + card(1200, 316)
     + f"""
 <text x="48" y="72" class="s up" font-size="34" font-weight="800" letter-spacing="-1" fill="{T["text"]}">On GitHub</text>
-<text x="1152" y="70" class="m up" font-size="14" fill="{T["text_dim"]}" text-anchor="end">{esc(stamp)}</text>
 {''.join(ts)}
 </svg>""",
 )
