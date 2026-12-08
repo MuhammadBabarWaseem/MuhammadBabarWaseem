@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 230" width="580" height="230" role="img" aria-label="Systems & intelligence: LLMs · RAG · AWS · Docker · PostgreSQL">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.bar{transform-box:fill-box;transform-origin:left;animation:gr 1.2s cubic-bezier(.2,.8,.2,1) .4s both}@keyframes gr{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1C1A28"/></pattern></defs><rect width="580" height="230" rx="22" fill="#0B0A12"/><rect width="580" height="230" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="229" rx="21.5" fill="none" stroke="#2A2838"/>
+<text x="48" y="60" class="m up" font-size="14" font-weight="600" fill="#8A86A3" letter-spacing=".5">AI &amp; PLATFORM</text>
+<text x="46" y="118" class="s up" font-size="36" font-weight="800" letter-spacing="-1.2" fill="#F4F2FF" style="animation-delay:.1s">Systems &amp; intelligence</text>
+<text x="48" y="156" class="m up" font-size="15" fill="#B8B4CC" style="animation-delay:.15s">LLMs · RAG · AWS · Docker · PostgreSQL</text>
+<rect x="48" y="172" width="484" height="10" rx="5" fill="#1A1828"/><rect x="48" y="172" width="300.1" height="10" rx="5" fill="#7C3AED" class="bar"/>
+<text x="48" y="210" class="m" font-size="13" fill="#8A86A3">current focus area</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 343 46" width="343" height="46" role="img" aria-label="Portfolio">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="341" height="44" rx="12" fill="#7C3AED" stroke="#7C3AED"/><text x="22" y="29" class="m" font-size="17" font-weight="700" fill="#0B0A12">Portfolio<tspan font-weight="400" fill="#8A86A3" font-size="14" dx="14">mbabarwaseem.vercel.app</tspan></text></svg>

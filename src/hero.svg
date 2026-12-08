@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hi, I'm Babar. Full stack engineer from Pakistan. I build scalable web and mobile apps and explore AI systems.">
+<style>
+/*FONTS*/
+.s{font-family:'SG',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'JB',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .7s both}@keyframes st{from{opacity:0;transform:rotate(-14deg) scale(.6)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#1C1A28"/></pattern></defs><rect width="1200" height="300" rx="22" fill="#0B0A12"/><rect width="1200" height="300" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="299" rx="21.5" fill="none" stroke="#2A2838"/>
+<g class="up" transform="translate(40,52) scale(.72)"><path d="M46 18 H154 V122 C154 152 130 170 100 182 C70 170 46 152 46 122 Z" fill="none" stroke="#F4F2FF" stroke-width="9"/>
+<clipPath id="crin"><path d="M62 34 H138 V120 C138 142 121 156 100 165 C79 156 62 142 62 120 Z"/></clipPath>
+<g clip-path="url(#crin)">
+<rect x="62" y="34" width="76" height="8" fill="#7C3AED"/>
+<text x="72" y="118" class="m" font-size="42" font-weight="700" fill="#F4F2FF">&lt;/&gt;</text>
+<rect x="62" y="128" width="76" height="36" rx="6" fill="#12111A" stroke="#2A2838"/>
+<text x="100" y="152" class="m" font-size="16" font-weight="700" fill="#7C3AED" text-anchor="middle">MBW</text>
+</g></g>
+<text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#F4F2FF" style="animation-delay:.1s">Hi, I'm</text>
+<rect x="410" y="60" width="196" height="76" rx="12" fill="#7C3AED" class="up" style="animation-delay:.2s"/>
+<text x="422" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#0B0A12" style="animation-delay:.2s">Babar</text>
+<text x="208" y="176" class="s up" font-size="23" fill="#B8B4CC" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
+<g class="up" style="animation-delay:0.45s"><rect x="208" y="214" width="190" height="36" rx="18" fill="#12111A" stroke="#7C3AED"/><text x="223" y="237" class="m" font-size="14" fill="#F4F2FF">full stack engineer</text></g><g class="up" style="animation-delay:0.53s"><rect x="409.6" y="214" width="131" height="36" rx="18" fill="#12111A" stroke="#353247"/><text x="424.6" y="237" class="m" font-size="14" fill="#F4F2FF">react native</text></g><g class="up" style="animation-delay:0.61s"><rect x="552.4000000000001" y="214" width="223" height="36" rx="18" fill="#12111A" stroke="#353247"/><text x="567.4000000000001" y="237" class="m" font-size="14" fill="#F4F2FF">LLMs · RAG · AI systems</text></g>
+<g class="st"><g transform="rotate(-4 1082 70)"><rect x="918" y="44" width="248" height="50" rx="10" fill="#7C3AED"/><text x="1042.0" y="76" class="m" font-size="17" font-weight="700" fill="#0B0A12" text-anchor="middle">mbabarwaseem.vercel.app</text></g></g>
+</svg>
