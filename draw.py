@@ -42,6 +42,35 @@ def esc(s):
     )
 
 
+_SG = None
+
+
+def sg_advance(text, size=68, tracking=-2.4):
+    """Pixel width of hero headline text (matches embedded Schibsted Grotesk)."""
+    global _SG
+    import os
+    from fontTools.ttLib import TTFont
+
+    if _SG is None:
+        root = os.path.dirname(os.path.abspath(__file__))
+        _SG = TTFont(os.path.join(root, "fonts", "SchibstedGrotesk.woff2"))
+    font = _SG
+    cmap = font.getBestCmap()
+    hmtx = font["hmtx"]
+    scale = size / font["head"].unitsPerEm
+    total = 0.0
+    for i, ch in enumerate(text):
+        gid = cmap.get(ord(ch))
+        if gid is None:
+            total += 400 * scale
+            continue
+        gname = font.getGlyphName(gid) if isinstance(gid, int) else gid
+        total += hmtx[gname][0] * scale
+        if i:
+            total += tracking
+    return total
+
+
 HEAD = '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{a}">
 <style>
 /*FONTS*/
@@ -92,8 +121,12 @@ for i, (text, hot) in enumerate(chips):
     )
     x += cw + 12
 
-# Leave gap after "Hi, I'm" so the badge does not cover the "m" (iberezh uses x=410 for shorter name)
-name_x, name_w = 468, 204
+HI_X = 206
+HI_GAP = 52  # clear space after the "m" before the purple badge
+hi_w = sg_advance("Hi, I'm")
+babar_w = sg_advance("Babar")
+name_x = int(max(HI_X + hi_w + HI_GAP, 502))
+name_w = int(babar_w + 60)
 
 hero_alt = (
     "Hi, I'm Babar. Full stack engineer from Pakistan. "
@@ -111,7 +144,7 @@ w(
     + card(1200, 300)
     + f"""
 <g class="up" transform="translate(40,52) scale(.72)">{MONOGRAM}</g>
-<text x="206" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.1s">Hi, I'm</text>
+<text x="{HI_X}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["text"]}" style="animation-delay:.1s">Hi, I'm</text>
 <rect x="{name_x}" y="60" width="{name_w}" height="76" rx="12" fill="{T["accent"]}" class="up" style="animation-delay:.2s"/>
 <text x="{name_x + name_w / 2}" y="118" class="s up" font-size="68" font-weight="800" letter-spacing="-2.4" fill="{T["accent_fg"]}" text-anchor="middle" style="animation-delay:.2s">Babar</text>
 <text x="208" y="176" class="s up" font-size="23" fill="{T["text_muted"]}" style="animation-delay:.3s">Full stack engineer from Pakistan. Web, mobile, and AI-powered products end to end.</text>
